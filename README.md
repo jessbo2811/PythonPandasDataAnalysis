@@ -2,7 +2,7 @@
 A collection of Python and Pandas projects exploring real-world datasets through exploratory data analysis, filtering, statistical summaries and pattern identification.
 
 # Projects
-##Electric Vehicle Charging Station Analysis
+## Electric Vehicle Charging Station Analysis
 - Explored EV charging infrastructure data using Pandas
 - Compared public and private charging station ownership
 - Analysed trends in accessibility and regional distribution
